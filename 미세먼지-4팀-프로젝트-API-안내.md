@@ -55,15 +55,130 @@ Authorization: none
 {
   "content": [
     {
-      "dataTime": "string",
-      "pm10Grade": "string",
-      "pm10Value": "string"
+      "dataTime": "2020-03-30 0:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 1:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 2:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 3:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 4:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 5:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 6:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 7:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 8:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 9:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 10:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 11:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 12:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 13:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 14:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 15:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 16:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 17:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 18:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 19:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 20:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 21:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 22:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
+    },
+    {
+      "dataTime": "2020-03-30 23:00",
+      "pm10Value": "40",
+      "pm10Grade": "2"
     }
   ],
   "location": {
-    "addr": "string",
-    "stationName": "string",
-    "tm": 0
+    "stationName": "역삼동",
+    "addr": "서울 강남구 역삼동 836-24",
+    "tm": 3.6
   }
 }
 ```
