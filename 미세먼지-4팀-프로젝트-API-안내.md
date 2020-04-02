@@ -210,20 +210,7 @@ Authorization: none
 |informData|예보가 되는 날짜를 반환합니다. ```dataTime```의 다음 날입니다.|```2020-04-01```|
 |informGrade|통보 코드를 반환합니다. 하나의 스트링 메시지로 통보되며 지역별로 구분됩니다.|```서울 : 보통/제주 : 좋음/전남 : 보통/전북 : 보통/광주 : 보통/경남 : 좋음/경북```|
 |informOverall|예보가 되는 날짜를 반환합니다.|```2020-04-01```|
-|images|예보 gif 이미지 중 최신 3개의 링크를 반환합니다.|```{
-    "content": {
-        "dataTime": "2020-04-02 17시 발표",
-        "informData": "2020-04-02",
-        "informGrade": "서울 : 보통,제주 : 보통,전남 : 보통,전북 : 보통,광주 : 보통,경남 : 보통,경북 : 보통,울산 : 보통,대구 : 보통,부산 : 보통,충남 : 보통,충북 : 보통,세종 : 보통,대전 : 보통,영동 : 좋음,영서 : 보통,경기남부 : 보통,경기북부 : 보통,인천 : 보통",
-        "informOverall": "○ [미세먼지] 전 권역이 '보통'으로 예상됨.",
-        "images": [
-            "http://www.airkorea.or.kr/file/viewImage/?atch_id=139021",
-            "http://www.airkorea.or.kr/file/viewImage/?atch_id=139022",
-            "http://www.airkorea.or.kr/file/viewImage/?atch_id=139023"
-        ]
-    }
-}```
-
+|images|예보 gif 이미지 중 최신 3개의 링크를 반환합니다.|```"images" : [ ...```
 #### 예시
 * 올바르게 처리되었을 경우 다음의 메시지를 반환합니다.
 
