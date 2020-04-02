@@ -2,6 +2,7 @@
 * 미세먼지 4팀 프로젝트 API를 안내하는 문서입니다.
 * API의 메인 링크는 다음과 같습니다. 8080 포트를 꼭 붙여주세요. http://ec2-15-164-216-75.ap-northeast-2.compute.amazonaws.com:8080/
 * API의 상태를 업데이트 하는 자동화 문서의 링크는 다음과 같습니다. http://ec2-15-164-216-75.ap-northeast-2.compute.amazonaws.com:8080/swagger-ui.html
+* API의 IP주소는 다음과 같습니다. 13.124.46.74:8080
 
 # API 문서 안내
 * 이번 API에서 제공되는 기능은 다음과 같습니다.
